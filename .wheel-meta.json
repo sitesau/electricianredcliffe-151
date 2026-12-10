@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1176,
+  "structure": "umbrella",
+  "slug": "electricianredcliffe-151",
+  "project": "electrical-services-redcliffe-c212bbc9b4a3977acaba6bc5bad95c29b",
+  "parent_t1_ref": "electricianredcliffe-002",
+  "node_role": "buffer",
+  "money_target": "electricianredcliffe.au",
+  "primary_kw": "electrical services redcliffe",
+  "intended_url": "https://sitesau.github.io/electricianredcliffe-151/",
+  "tier": "T2",
+  "writeback_nonce": "f2f4836e68ec35f0",
+  "links": [
+    {
+      "target_url": "https://cloudsites-hub.pages.dev/sites-01/electrical-services-redcliffe/",
+      "anchor": "Electrical Services Redcliffe: A Practical Homeowner Guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
